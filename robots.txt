@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://roguepilotillustrate.github.io/battlefield-6-cpu-100-stutter-fix/sitemap.xml
